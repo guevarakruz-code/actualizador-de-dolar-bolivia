@@ -1,9 +1,9 @@
 {
-  "blue_compra": 12,
-  "blue_venta": 12.04,
+  "blue_compra": 12.01,
+  "blue_venta": 12.05,
   "oficial_compra": 11.96,
   "oficial_venta": 11.96,
-  "consultado_en": "2026-12-02T18:15:22.075292+00:00",
+  "consultado_en": "2026-12-02T18:30:18.734374+00:00",
   "bcb_oficial": 11.96,
   "bcb_ufv": 3.38555
 }
